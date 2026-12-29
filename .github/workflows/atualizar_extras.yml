@@ -1,0 +1,29 @@
+name: Atualizar Outras Cameras
+
+on:
+  schedule:
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar codigo
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Extrair links das cameras
+        run: python scraper.py
+
+      - name: Salvar lista atualizada
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add outras_cameras.m3u
+          git commit -m "Atualiza links das cameras" || exit 0
+          git push
