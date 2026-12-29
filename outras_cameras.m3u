@@ -1,7 +1,9 @@
 #EXTM3U
 #EXTINF:-1 group-title="Carolina do Norte", Clinton NC Ao Vivo
-https://media-hls.wral.com/vodhttporigins3/_definst_/smil:amazons3/api-vod-prod-renditions/cfc7661e-8018-5d37-ae3f-3cccf5d5457e-5f65b95f61b3/d32184fe-db08-43e0-8e0b-d860368a5876/playlist.smil/playlist.m3u8
+https://video-thumbnails.wral.com/thumbnail?src=https%3A%2F%2Fmedia-hls.wral.com%2Flivehttporigin%2F_definst_%2Fmp4%3Aclinton_downtown.stream%2Fplaylist.m3u8
 #EXTINF:-1 group-title="Carolina do Norte", Centro de Goldsboro NC
-https://media-hls.wral.com/vodhttporigins3/_definst_/smil:amazons3/api-vod-prod-renditions/cfc7661e-8018-5d37-ae3f-3cccf5d5457e-5f65b95f61b3/d32184fe-db08-43e0-8e0b-d860368a5876/playlist.smil/playlist.m3u8
+https://video-thumbnails.wral.com/thumbnail?src=https%3A%2F%2Fmedia-hls.wral.com%2Flivehttporigin%2F_definst_%2Fmp4%3Agoldsboro_downtown.stream%2Fplaylist.m3u8
 #EXTINF:-1 group-title="Carolina do Norte", Centro de Louisburg NC
-https://media-hls.wral.com/vodhttporigins3/_definst_/smil:amazons3/api-vod-prod-renditions/cfc7661e-8018-5d37-ae3f-3cccf5d5457e-5f65b95f61b3/d32184fe-db08-43e0-8e0b-d860368a5876/playlist.smil/playlist.m3u8
+https://video-thumbnails.wral.com/thumbnail?src=https%3A%2F%2Fmedia-hls.wral.com%2Flivehttporigin%2F_definst_%2Fmp4%3Alouisburg.stream%2Fplaylist.m3u8
+#EXTINF:-1 group-title="Carolina do Norte", Bryson City Train Depot (NC)
+https://stream.resortcams.com/live/greatsmokyrailroad.stream/playlist.m3u8
