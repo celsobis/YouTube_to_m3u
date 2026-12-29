@@ -3,22 +3,24 @@ import urllib.request
 
 CAMERAS = [
     # Schooners (Flórida)
-    ("Schooners Beach Cam", "Schooners", "https://schooners.com"),
-    ("Schooners Sunset Cam", "Schooners", "https://schooners.com"),
-    ("Schooners Hill Bar Cam", "Schooners", "https://schooners.com"),
+    ("Schooners Beach Cam", "Schooners", "https://schooners.com" + "/multimedia/beachcam.htm"),
+    ("Schooners Sunset Cam", "Schooners", "https://schooners.com" + "/multimedia/sunsetcam.htm"),
+    ("Schooners Hill Bar Cam", "Schooners", "https://schooners.com" + "/multimedia/hillbarcam.htm"),
 
     # WRAL (Carolina do Norte)
     ("WRAL Azalea Gardens", "Carolina do Norte", "https://wralgardens.com"),
-    ("Clinton NC Ao Vivo", "Carolina do Norte", "https://wral.com"),
-    ("Centro de Goldsboro NC", "Carolina do Norte", "https://wral.com"),
-    ("Centro de Louisburg NC", "Carolina do Norte", "https://wral.com"),
+    ("Clinton NC Ao Vivo", "Carolina do Norte", "https://wral.com" + "/archive/19388572/"),
+    ("Centro de Goldsboro NC", "Carolina do Norte", "https://wral.com" + "/archive/22009595/"),
+    ("Centro de Louisburg NC", "Carolina do Norte", "https://wral.com" + "/archive/20223209/"),
 
     # Brasil e Montanhas EUA
-    ("Campos do Jordao - Vila Jaguaribe", "Brasil", "https://netcampos.com"),
-    ("Campos do Jordao - SP 123 KM 33", "Brasil", "https://netcampos.com"),
-    ("Mt Princeton Infinity Pool (Colorado)", "EUA", "https://mtprinceton.com"),
-    ("Bryson City Train Depot (NC)", "Carolina do Norte", "https://explorebrysoncity.com"),
+    ("Campos do Jordao - Vila Jaguaribe", "Brasil", "https://netcampos.com" + "/cameras/webcam-netcampos-vila-jaguaribe-campos-do-jordao.html"),
+    ("Campos do Jordao - SP 123 KM 33", "Brasil", "https://netcampos.com" + "/cameras/sp-123-floriano-rodrigues-pinheiro-km-033-sentido-campos-do-jordao.html"),
+    ("Mt Princeton Infinity Pool (Colorado)", "EUA", "https://mtprinceton.com" + "/infinity-pool-webcam/"),
+    ("Bryson City Train Depot (NC)", "Carolina do Norte", "https://explorebrysoncity.com" + "/plan-your-visit/bryson-city-smoky-mountain-webcams/"),
 ]
+
+
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
