@@ -1,5 +1,6 @@
 import re
 import urllib.request
+import urllib.parse
 
 CAMERAS = [
     # Schooners (Flórida)
@@ -20,11 +21,15 @@ CAMERAS = [
     ("Bryson City Train Depot (NC)", "Carolina do Norte", "https://explorebrysoncity.com" + "/plan-your-visit/bryson-city-smoky-mountain-webcams/"),
 ]
 
-
-
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
+
+def limpar_link(link):
+    link = urllib.parse.unquote(link)
+    if "src=" in link:
+        link = link.split("src=")[-1].split("&")[0]
+    return link
 
 def buscar_m3u8(url):
     try:
@@ -33,7 +38,7 @@ def buscar_m3u8(url):
         
         links = re.findall(r'https?://[^\s"\'<>]+\.m3u8[^\s"\'<>]*', html)
         if links:
-            return links[0]
+            return limpar_link(links[0])
             
         iframes = re.findall(r'<iframe[^>]+src=["\'](https?://[^"\']+)["\']', html, re.IGNORECASE)
         for iframe_url in iframes:
@@ -41,7 +46,7 @@ def buscar_m3u8(url):
             html_if = urllib.request.urlopen(req_if, timeout=15).read().decode("utf-8", errors="ignore")
             links_if = re.findall(r'https?://[^\s"\'<>]+\.m3u8[^\s"\'<>]*', html_if)
             if links_if:
-                return links_if[0]
+                return limpar_link(links_if[0])
     except Exception as e:
         print(f"Erro ao ler {url}: {e}")
     return None
